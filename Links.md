@@ -1,9 +1,3 @@
----
-section: links
-title: 'Links to remember'
-author: 'benjamin-italiaander'
-date: 2024
----
 # Here are links that i for some reason like to remember and share
 
 ## Linux cli tools
