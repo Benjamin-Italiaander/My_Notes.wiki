@@ -42,7 +42,7 @@ Here are links that i for some reason like to remember and share
 ## Markdown
 - [BOOKDOWN Write HTML, PDF, ePub, and Kindle books with R Markdown](https://bookdown.org/)
 - [GitHub](https://github.com) made a nice [extended markdown manual](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-
+- [self-rendering markdown + LaTeX documents](https://github.com/susam/texme)
 
 ## Boot stick creation tools
 - [ventoy USB tool](https://www.ventoy.net/en/index.html)  is an open source tool to create bootable USB drive for ISO/WIM/IMG/VHD(x)/EFI files. 
